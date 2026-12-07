@@ -16,4 +16,4 @@ Contributions are welcome! If you have suggestions, improvements, or additional 
 
 ## Author
 
-elsayed elmandoh - AI Engineer - [elsayedelmandoh.github.io](https://elsayedelmandoh.github.io/)
+elsayed elmandoh - nlp/llm engineer - [elsayedelmandoh.github.io](https://elsayedelmandoh.github.io/)
