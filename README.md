@@ -1,4 +1,4 @@
-# Arabic Abstractive Summarization
+# Arabic abstractive summarization
 
 ## Results figure
 
