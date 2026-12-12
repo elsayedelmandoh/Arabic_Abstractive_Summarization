@@ -39,6 +39,8 @@ For a file, use `python src/summarize.py --input paragraph.txt`. The first run d
 
 [![Terminal recording showing the Arabic summarization command and its output](docs/media/demo-poster.png)](docs/media/demo.mp4)
 
+The same recording is on YouTube at [youtu.be/mLFL4D4SiIw](https://youtu.be/mLFL4D4SiIw).
+
 The [Hugging Face Space](https://huggingface.co/spaces/elsayedelmandoh/arabic-summarization-mt5) is a placeholder and does not run the summarizer.
 
 The video shows the raw model output. In this example, the model adds details that are not in the input.
