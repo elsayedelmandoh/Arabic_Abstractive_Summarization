@@ -1,5 +1,8 @@
 # Arabic abstractive summarization
 
+Live demo: https://huggingface.co/spaces/elsayedelmandoh/arabic-summarization-mt5 — a placeholder page for now; nothing runs there yet.
+
+
 ## Results figure
 
 ![Fine-tuned mT5 base for Arabic abstractive summarization, scored with ROUGE on the competition validation set.](docs/figures/fig-aic.png)
