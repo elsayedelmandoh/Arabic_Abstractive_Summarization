@@ -1,5 +1,11 @@
 # Arabic Abstractive Summarization
 
+## Results figure
+
+![Fine-tuned mT5 base for Arabic abstractive summarization, scored with ROUGE on the competition validation set.](docs/figures/fig-aic.png)
+
+Fine-tuned mT5 base for Arabic abstractive summarization, scored with ROUGE on the competition validation set.
+
 ## Table of Contents
 
 - [Overview](#overview)
